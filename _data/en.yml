@@ -2,7 +2,7 @@
 
 meta:
   titulok: Verifidia – digital compliance with confidence
-  popis: We help management make confident decisions in a regulated environment – DORA, NIS2, the Slovak Cybersecurity Act, ISO 27001. Advisory, the Nodiem platform and training.
+  popis: We help management make confident decisions in a regulated environment – DORA, the Slovak Cybersecurity Act (NIS2), CRA. Advisory, the Nodiem platform and training.
   locale: en_GB
   preskocit: Skip to content
   menu: Main navigation
@@ -38,13 +38,12 @@ hero:
 regulacie:
   - DORA
   - NIS2 (via Cybersecurity Act)
-  - ISO 27001
   - CRA
 
 pristup:
   znacka: Our approach
   nadpis: Regulation translated into decisions.
-  text: DORA, CRA, NIS2 and ISO 27001 are manageable. Instead of audit jargon you get clear recommendations your board and your team both understand.
+  text: The DORA Regulation, the Slovak Cybersecurity Act (NIS2 Directive) and the Cyber Resilience Act (CRA) can all be managed with a clear overview. Instead of audit jargon you get practical implementation recommendations that your board and your team both understand.
   stlpce:
     - nazov: What you must do
       text: Obligations that actually apply to you – based on your sector, size, service criticality and suppliers.
@@ -58,7 +57,7 @@ sluzby:
   nadpis: From board decisions to everyday behaviour.
   polozky:
     - nazov: Regulatory advisory
-      text: Gap analyses and implementation of DORA, NIS2, the Cybersecurity Act, ISO 27001 and CRA. Reports and board materials written for management.
+      text: Gap analyses and implementation of DORA, the Cybersecurity Act (NIS2) and CRA. Reports and board materials written for management.
     - nazov: Nodiem
       text: A living map of your assets, ICT suppliers and the risks between them. A third-party register ready for supervision – not a spreadsheet that's outdated the day it's saved.
     - nazov: Training and awareness
@@ -90,6 +89,7 @@ o_nas:
   text: The name says what we do. We verify that your decisions on regulation, cybersecurity and risk management are sound, defensible and ready for supervision. We combine expert advisory with our own software, so recommendations don't end up as a one-off report.
   ludia_nadpis: Who is behind Verifidia
   linkedin: LinkedIn profile
+  certifikaty: Certifications
 
 kontakt:
   znacka: Contact

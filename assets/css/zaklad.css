@@ -123,6 +123,21 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .clovek__text { color: var(--text-tlmeny); }
 .clovek__odkaz { justify-self: start; font-size: .92rem; color: var(--akcent); text-decoration: none; border-bottom: 1px solid var(--linka); padding-bottom: 2px; }
 .clovek__odkaz:hover { border-color: var(--akcent); }
+.certifikaty { display: grid; gap: .8rem; padding-top: 1.2rem; border-top: 1px solid var(--linka); }
+.certifikaty__nadpis { font-size: .74rem; letter-spacing: .22em; text-transform: uppercase; color: var(--text-tlmeny); }
+.certifikaty__zoznam { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem; }
+.certifikaty__zoznam li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.cert {
+  display: flex; align-items: center; gap: .7rem; height: 100%;
+  padding: .7rem .9rem; border: 1px solid var(--linka); border-radius: 12px;
+  background: var(--akcent-jemny); text-decoration: none; color: inherit;
+}
+a.cert:hover { border-color: var(--akcent); }
+.cert__skratka { font-family: var(--font-nadpis); font-size: 1.1rem; line-height: 1.2; color: var(--akcent); white-space: nowrap; }
+.cert__popis { font-size: .78rem; line-height: 1.35; color: var(--text-tlmeny); }
+.cert__texty { display: flex; flex-direction: column; gap: .15rem; min-width: 0; }
+.cert__obrazok { flex: none; width: 48px; height: 48px; object-fit: contain; }
+a.cert .cert__skratka::after { content: " ↗"; font-size: .8em; opacity: .7; }
 
 .kontakt__in { max-width: 46rem; }
 .kontakt__email { display: inline-block; margin: 2rem 0 2rem; font-family: var(--font-nadpis); font-size: clamp(1.6rem, 4vw, 2.6rem); color: var(--akcent); text-decoration: none; border-bottom: 1px solid var(--linka); word-break: break-word; }
@@ -166,6 +181,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .nodiem__body { grid-template-columns: 1fr; }
   .sluzba { padding: 1.6rem 1.3rem; }
   .akcie .tlacidlo { width: 100%; }
+  .certifikaty__zoznam { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

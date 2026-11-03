@@ -1,7 +1,7 @@
 {%- assign t = site.data[page.lang] -%}
 {%- comment -%}
-  Ilustračný graf závislostí: firma → dodávatelia → sub-dodávatelia.
-  Zvýraznený uzol = spoločný sub-dodávateľ, od ktorého nepriamo závisia viaceré služby.
+  Ilustračný graf závislostí: firma → dodávatelia → subdodávatelia.
+  Zvýraznený uzol = spoločný subdodávateľ, od ktorého nepriamo závisia viaceré služby.
 {%- endcomment -%}
 <svg class="graf {{ include.trieda }}" viewBox="0 0 560 400" role="img" aria-label="{{ t.nodiem.nadpis }}">
   <g class="graf__hrany">

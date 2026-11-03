@@ -2,6 +2,10 @@
 # - foto: cesta k fotke, napr. /assets/img/lydia.jpg (štvorcová, aspoň 400×400 px).
 #   Kým je prázdna, zobrazia sa iniciály.
 # - Ďalšieho človeka pridáte skopírovaním celého bloku od „- meno:“.
+# - certifikaty: obrazok = cesta k oficiálnemu badge (PNG/SVG z Credly alebo od vydavateľa),
+#   napr. /assets/img/certifikaty/crisc.png, alebo celá adresa obrázka z Credly (https://images.credly.com/...).
+#   Kým je prázdny, zobrazí sa textový štítok.
+#   odkaz = overenie certifikátu (napr. Credly); prázdny = bez odkazu.
 
 - meno: Lýdia Kapišinská
   rola: Founder & CEO
@@ -9,5 +13,27 @@
   linkedin: https://www.linkedin.com/in/lydia-kapisinska/
   foto: ""
   text:
-    sk: Lýdia pomáha vedeniu firiem porozumieť DORA, NIS2, zákonu o kybernetickej bezpečnosti a ISO 27001 a premeniť ich na rozhodnutia, ktoré sú praktické a obhájiteľné pred dohľadom. Venuje sa kybernetickej bezpečnosti, riadeniu rizík a tretích strán a regulačný jazyk prekladá do reči, ktorej rozumie board. O regulácii a digitálnej odolnosti pravidelne píše na LinkedIne.
-    en: Lýdia helps management understand DORA, NIS2, the Slovak Cybersecurity Act and ISO 27001 and turn them into decisions that are practical and defensible before supervisors. She focuses on cybersecurity, risk and third-party management, translating regulatory language into terms a board can act on. She writes regularly about regulation and digital resilience on LinkedIn.
+    sk: Lýdia pomáha vedeniu firiem porozumieť nariadeniu DORA, zákonu o kybernetickej bezpečnosti (NIS2) a nariadeniu CRA a premeniť ich na rozhodnutia, ktoré sú praktické a obhájiteľné pred dohľadom. Venuje sa kybernetickej bezpečnosti, riadeniu rizík a tretích strán a regulačný jazyk prekladá do reči, ktorej rozumie board. O regulácii a digitálnej odolnosti pravidelne píše na LinkedIne.
+    en: Lýdia helps management understand the DORA Regulation, the Slovak Cybersecurity Act (NIS2) and the Cyber Resilience Act (CRA) and turn them into decisions that are practical and defensible before supervisors. She focuses on cybersecurity, risk and third-party management, translating regulatory language into terms a board can act on. She writes regularly about regulation and digital resilience on LinkedIn.
+  certifikaty:
+    - skratka: CRISC
+      popis:
+        sk: ISACA · riziká a kontrola IS
+        en: ISACA · risk and IS control
+      nazov: Certified in Risk and Information Systems Control
+      obrazok: https://images.credly.com/size/340x340/images/ae3fd7fe-ace5-4a72-867b-6e2d93dd4caa/018bc8478c84ec2a681e649c4718a690a7445617.png
+      odkaz: https://www.credly.com/badges/0abb81a3-4da6-4bd8-937d-a2afe9f0419b/public_url
+    - skratka: ITIL 4
+      popis:
+        sk: Riadenie IT služieb
+        en: IT service management
+      nazov: ITIL 4
+      obrazok: /assets/img/certifikaty/itil4.svg
+      odkaz: ""
+    - skratka: MKB
+      popis:
+        sk: Manažér kybernetickej bezpečnosti
+        en: Cybersecurity manager (SK)
+      nazov: Certifikovaný manažér kybernetickej bezpečnosti
+      obrazok: ""
+      odkaz: ""

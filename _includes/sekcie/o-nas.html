@@ -25,6 +25,27 @@
         {%- if c.linkedin != "" %}
         <a class="clovek__odkaz" href="{{ c.linkedin }}" target="_blank" rel="noopener">{{ t.o_nas.linkedin }} <span aria-hidden="true">↗</span></a>
         {%- endif %}
+        {%- if c.certifikaty and c.certifikaty.size > 0 %}
+        <div class="certifikaty">
+          <p class="certifikaty__nadpis">{{ t.o_nas.certifikaty }}</p>
+          <ul class="certifikaty__zoznam">
+            {%- for cert in c.certifikaty %}
+            <li>
+              {%- if cert.odkaz != "" %}<a class="cert" href="{{ cert.odkaz }}" target="_blank" rel="noopener" title="{{ cert.nazov }}">{% else %}<span class="cert" title="{{ cert.nazov }}">{% endif -%}
+              {%- if cert.obrazok != "" %}
+                {%- if cert.obrazok contains "://" %}{% assign cert_src = cert.obrazok %}{% else %}{% assign cert_src = cert.obrazok | relative_url %}{% endif %}
+                <img class="cert__obrazok" src="{{ cert_src }}" alt="" width="48" height="48" loading="lazy">
+              {%- endif %}
+                <span class="cert__texty">
+                  <span class="cert__skratka">{{ cert.skratka }}</span>
+                  <span class="cert__popis">{{ cert.popis[page.lang] }}</span>
+                </span>
+              {%- if cert.odkaz != "" %}</a>{% else %}</span>{% endif -%}
+            </li>
+            {%- endfor %}
+          </ul>
+        </div>
+        {%- endif %}
       </article>
       {%- endfor %}
     </div>
