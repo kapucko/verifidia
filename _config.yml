@@ -2,11 +2,11 @@
 title: Verifidia
 
 # Adresa webu. Pri vlastnej doméne napr. "https://www.verifidia.sk"
-url: ""
+url: "https://kapucko.github.io"
 
 # Ak web beží na adrese typu https://kapucko.github.io/verifidia, nastavte baseurl: "/verifidia"
 # Pri vlastnej doméne nechajte prázdne.
-baseurl: ""
+baseurl: "/verifidia"
 
 # Predvolený jazyk stránok
 defaults:
