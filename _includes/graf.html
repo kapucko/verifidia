@@ -1,0 +1,32 @@
+{%- assign t = site.data[page.lang] -%}
+{%- comment -%}
+  Ilustračný graf závislostí: firma → dodávatelia → sub-dodávatelia.
+  Zvýraznený uzol = spoločný sub-dodávateľ, od ktorého nepriamo závisia viaceré služby.
+{%- endcomment -%}
+<svg class="graf {{ include.trieda }}" viewBox="0 0 560 400" role="img" aria-label="{{ t.nodiem.nadpis }}">
+  <g class="graf__hrany">
+    <line x1="240" y1="210" x2="130" y2="120"/><line x1="240" y1="210" x2="240" y2="80"/><line x1="240" y1="210" x2="350" y2="130"/>
+    <line x1="240" y1="210" x2="360" y2="285"/><line x1="240" y1="210" x2="240" y2="330"/><line x1="240" y1="210" x2="120" y2="290"/>
+    <line x1="130" y1="120" x2="50" y2="180"/><line x1="120" y1="290" x2="50" y2="180"/><line x1="130" y1="120" x2="95" y2="40"/>
+    <line x1="240" y1="330" x2="330" y2="380"/><line x1="360" y1="285" x2="330" y2="380"/><line x1="120" y1="290" x2="110" y2="375"/>
+    <line x1="240" y1="80" x2="175" y2="20"/>
+  </g>
+  <g class="graf__riziko">
+    <line x1="240" y1="80" x2="430" y2="200"/><line x1="350" y1="130" x2="430" y2="200"/><line x1="360" y1="285" x2="430" y2="200"/>
+  </g>
+  <g class="graf__uzly">
+    <circle cx="130" cy="120" r="8"/><circle cx="240" cy="80" r="8"/><circle cx="350" cy="130" r="8"/>
+    <circle cx="360" cy="285" r="8"/><circle cx="240" cy="330" r="8"/><circle cx="120" cy="290" r="8"/>
+  </g>
+  <g class="graf__sub">
+    <circle cx="50" cy="180" r="5"/><circle cx="95" cy="40" r="5"/><circle cx="330" cy="380" r="5"/>
+    <circle cx="110" cy="375" r="5"/><circle cx="175" cy="20" r="5"/>
+  </g>
+  <circle class="graf__pulz" cx="430" cy="200" r="11"/>
+  <circle class="graf__spolocny" cx="430" cy="200" r="9"/>
+  <circle class="graf__firma" cx="240" cy="210" r="17"/>
+  {%- if include.popisy %}
+  <text class="graf__popis" x="240" y="252" text-anchor="middle">{{ t.nodiem.graf_firma }}</text>
+  <text class="graf__popis graf__popis--riziko" x="450" y="196"><tspan x="450">{{ t.nodiem.graf_spolocny_1 }}</tspan><tspan x="450" dy="16">{{ t.nodiem.graf_spolocny_2 }}</tspan></text>
+  {%- endif %}
+</svg>

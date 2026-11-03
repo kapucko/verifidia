@@ -1,0 +1,21 @@
+{%- assign t = site.data[page.lang] -%}
+<section class="hero" id="uvod">
+  <div class="wrap hero__in">
+    <div class="hero__text">
+      <p class="hero__claim">{{ t.claim }}</p>
+      <h1 class="hero__nadpis">{{ t.hero.nadpis }}</h1>
+      <p class="hero__popis">{{ t.hero.text }}</p>
+      <div class="akcie">
+        <a class="tlacidlo" href="#kontakt">{{ t.tlacidla.hlavne }}</a>
+        <a class="tlacidlo tlacidlo--obrys" href="#sluzby">{{ t.tlacidla.sekundarne }}</a>
+      </div>
+      <ul class="regulacie">
+        {%- for r in t.regulacie %}<li>{{ r }}</li>{% endfor -%}
+      </ul>
+    </div>
+    <div class="hero__vizual" aria-hidden="true">
+      <div class="dlazdica">{% include monogram.html trieda="dlazdica__v" %}</div>
+      <div class="dlazdica dlazdica--tmava">{% include nodiem-ikona.html trieda="dlazdica__n" %}</div>
+    </div>
+  </div>
+</section>

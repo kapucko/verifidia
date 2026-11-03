@@ -1,0 +1,10 @@
+# Kontaktné a firemné údaje – zapísané len raz, web ich použije všade.
+# Prázdna hodnota ("") = položka sa na webe nezobrazí.
+
+# TODO: overiť / zmeniť na skutočný e-mail
+email: info@verifidia.sk
+telefon: ""
+linkedin: ""
+
+# Údaje do pätičky (napr. "Algolabs s.r.o., IČO 12 345 678"). Zatiaľ prázdne.
+firma: ""

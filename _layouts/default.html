@@ -1,0 +1,16 @@
+{%- assign t = site.data[page.lang] -%}
+<!doctype html>
+<html lang="{{ page.lang }}">
+<head>
+{% include head.html %}
+</head>
+<body>
+{% include defs.html %}
+<a class="skip" href="#obsah">{{ t.meta.preskocit }}</a>
+{% include header.html %}
+<main id="obsah">
+{{ content }}
+</main>
+{% include footer.html %}
+</body>
+</html>

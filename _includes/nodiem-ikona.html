@@ -1,0 +1,2 @@
+{%- comment -%} Ikona Nodiem (uzol s lupeňmi). {%- endcomment -%}
+<svg class="nodiem-ikona {{ include.trieda }}" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><g fill="none" stroke="url(#v-zlato)" stroke-width="1.6">{% for uhol in (0..5) %}<ellipse cx="50" cy="29" rx="8" ry="21" transform="rotate({{ uhol | times: 60 }} 50 50)"/>{% endfor %}</g><g fill="url(#v-zlato)"><circle cx="50" cy="50" r="7"/>{% for uhol in (0..5) %}<circle cx="50" cy="7" r="3.6" transform="rotate({{ uhol | times: 60 }} 50 50)"/>{% endfor %}</g></svg>

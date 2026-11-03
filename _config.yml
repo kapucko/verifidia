@@ -1,0 +1,24 @@
+# Základné nastavenia webu
+title: Verifidia
+
+# Adresa webu. Pri vlastnej doméne napr. "https://www.verifidia.sk"
+url: ""
+
+# Ak web beží na adrese typu https://kapucko.github.io/verifidia, nastavte baseurl: "/verifidia"
+# Pri vlastnej doméne nechajte prázdne.
+baseurl: ""
+
+# Predvolený jazyk stránok
+defaults:
+  - scope:
+      path: ""
+    values:
+      lang: sk
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules
+  - _nahlad

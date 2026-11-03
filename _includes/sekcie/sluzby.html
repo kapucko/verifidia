@@ -1,0 +1,18 @@
+{%- assign t = site.data[page.lang] -%}
+<section class="sekcia sluzby" id="sluzby">
+  <div class="wrap">
+    <header class="sekcia__hlava">
+      <p class="sekcia__znacka">{{ t.sluzby.znacka }}</p>
+      <h2>{{ t.sluzby.nadpis }}</h2>
+    </header>
+    <ul class="sluzby__zoznam">
+      {%- for s in t.sluzby.polozky %}
+      <li class="sluzba">
+        <span class="sluzba__cislo" aria-hidden="true">0{{ forloop.index }}</span>
+        <h3>{{ s.nazov }}</h3>
+        <p>{{ s.text }}</p>
+      </li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>

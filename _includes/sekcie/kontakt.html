@@ -1,0 +1,25 @@
+{%- assign t = site.data[page.lang] -%}
+{%- assign k = site.data.kontakt -%}
+<section class="sekcia kontakt" id="kontakt">
+  <div class="wrap">
+  <div class="kontakt__in">
+    <p class="sekcia__znacka">{{ t.kontakt.znacka }}</p>
+    <h2>{{ t.kontakt.nadpis }}</h2>
+    <p class="sekcia__uvod">{{ t.kontakt.text }}</p>
+    {%- if k.email != "" %}
+    <a class="kontakt__email" href="mailto:{{ k.email }}">{{ k.email }}</a>
+    {%- endif %}
+    <div class="akcie">
+      {%- if k.email != "" %}
+      <a class="tlacidlo" href="mailto:{{ k.email }}?subject={{ t.tlacidla.hlavne | uri_escape }}">{{ t.tlacidla.hlavne }}</a>
+      {%- endif %}
+      {%- if k.telefon != "" %}
+      <a class="tlacidlo tlacidlo--obrys" href="tel:{{ k.telefon | remove: ' ' }}">{{ k.telefon }}</a>
+      {%- endif %}
+      {%- if k.linkedin != "" %}
+      <a class="tlacidlo tlacidlo--obrys" href="{{ k.linkedin }}" rel="noopener">LinkedIn</a>
+      {%- endif %}
+    </div>
+  </div>
+  </div>
+</section>

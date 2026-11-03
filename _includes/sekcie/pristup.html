@@ -1,0 +1,19 @@
+{%- assign t = site.data[page.lang] -%}
+<section class="sekcia pristup" id="pristup">
+  <div class="wrap">
+    <header class="sekcia__hlava">
+      <p class="sekcia__znacka">{{ t.pristup.znacka }}</p>
+      <h2>{{ t.pristup.nadpis }}</h2>
+      <p class="sekcia__uvod">{{ t.pristup.text }}</p>
+    </header>
+    <ol class="stlpce">
+      {%- for s in t.pristup.stlpce %}
+      <li class="stlpec">
+        <span class="stlpec__cislo" aria-hidden="true">{% cycle 'I', 'II', 'III' %}</span>
+        <h3>{{ s.nazov }}</h3>
+        <p>{{ s.text }}</p>
+      </li>
+      {%- endfor %}
+    </ol>
+  </div>
+</section>

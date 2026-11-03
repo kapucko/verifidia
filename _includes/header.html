@@ -1,0 +1,18 @@
+{%- assign t = site.data[page.lang] -%}
+<header class="hlavicka">
+  <div class="wrap hlavicka__in">
+    <a class="znacka" href="{{ '/' | relative_url }}{% if page.lang == 'en' %}en/{% endif %}" aria-label="Verifidia">
+      {% include monogram.html trieda="znacka__v" %}
+      <span class="znacka__slovo">Verifidia</span>
+    </a>
+    <nav class="menu" aria-label="{{ t.meta.menu }}">
+      {%- for polozka in t.navigacia %}
+      <a href="{{ polozka.odkaz }}">{{ polozka.text }}</a>
+      {%- endfor %}
+    </nav>
+    <div class="hlavicka__akcie">
+      <a class="jazyk" href="{{ t.jazyk.iny_odkaz | relative_url }}" hreflang="{% if page.lang == 'sk' %}en{% else %}sk{% endif %}" lang="{% if page.lang == 'sk' %}en{% else %}sk{% endif %}" title="{{ t.jazyk.iny_nazov }}">{{ t.jazyk.iny_text }}</a>
+      <a class="tlacidlo tlacidlo--male" href="#kontakt">{{ t.tlacidla.hlavicka }}</a>
+    </div>
+  </div>
+</header>

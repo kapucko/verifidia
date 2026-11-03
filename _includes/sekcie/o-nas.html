@@ -1,0 +1,33 @@
+{%- assign t = site.data[page.lang] -%}
+{%- assign ludia = site.data.ludia -%}
+<section class="sekcia o-nas" id="o-nas">
+  <div class="wrap o-nas__in">
+    <div class="o-nas__uvod">
+      <p class="sekcia__znacka">{{ t.o_nas.znacka }}</p>
+      <h2>{{ t.o_nas.nadpis }}</h2>
+      <p class="o-nas__text">{{ t.o_nas.text }}</p>
+    </div>
+    {%- if ludia and ludia.size > 0 %}
+    <div class="ludia">
+      <p class="sekcia__znacka">{{ t.o_nas.ludia_nadpis }}</p>
+      {%- for c in ludia %}
+      <article class="clovek">
+        <div class="clovek__hlava">
+          <div class="clovek__foto">
+            {%- if c.foto != "" %}<img src="{{ c.foto | relative_url }}" alt="{{ c.meno }}" width="96" height="96">{% else %}<span aria-hidden="true">{{ c.inicialy }}</span>{% endif -%}
+          </div>
+          <div>
+            <h3 class="clovek__meno">{{ c.meno }}</h3>
+            <p class="clovek__rola">{{ c.rola }}</p>
+          </div>
+        </div>
+        <p class="clovek__text">{{ c.text[page.lang] }}</p>
+        {%- if c.linkedin != "" %}
+        <a class="clovek__odkaz" href="{{ c.linkedin }}" target="_blank" rel="noopener">{{ t.o_nas.linkedin }} <span aria-hidden="true">↗</span></a>
+        {%- endif %}
+      </article>
+      {%- endfor %}
+    </div>
+    {%- endif %}
+  </div>
+</section>

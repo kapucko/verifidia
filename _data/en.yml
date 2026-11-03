@@ -1,0 +1,100 @@
+# English texts. Same structure as sk.yml.
+
+meta:
+  titulok: Verifidia – digital compliance with confidence
+  popis: We help management make confident decisions in a regulated environment – DORA, NIS2, the Slovak Cybersecurity Act, ISO 27001. Advisory, the Nodiem platform and training.
+  locale: en_GB
+  preskocit: Skip to content
+  menu: Main navigation
+
+jazyk:
+  iny_text: SK
+  iny_nazov: Slovensky
+  iny_odkaz: /
+
+navigacia:
+  - text: Our approach
+    odkaz: "#pristup"
+  - text: Services
+    odkaz: "#sluzby"
+  - text: Nodiem
+    odkaz: "#nodiem"
+  - text: Contact
+    odkaz: "#kontakt"
+
+tlacidla:
+  hlavne: Book an intro consultation
+  hlavicka: Consultation
+  sekundarne: What we do
+  nodiem: Join the pilot
+  napisat: Send an e-mail
+
+claim: Think resilient.
+
+hero:
+  nadpis: Make regulatory decisions with confidence.
+  text: We help management understand regulation, manage risk and decide on third parties in a way that is defensible, practical and ready for supervision.
+
+regulacie:
+  - DORA
+  - NIS2 (via Cybersecurity Act)
+  - ISO 27001
+  - CRA
+
+pristup:
+  znacka: Our approach
+  nadpis: Regulation translated into decisions.
+  text: DORA, CRA, NIS2 and ISO 27001 are manageable. Instead of audit jargon you get clear recommendations your board and your team both understand.
+  stlpce:
+    - nazov: What you must do
+      text: Obligations that actually apply to you – based on your sector, size, service criticality and suppliers.
+    - nazov: What makes sense
+      text: Measures with the biggest impact on your resilience, ranked by priority.
+    - nazov: What you can skip
+      text: Box-ticking exercises and paperwork for the drawer that aren't worth your time or budget.
+
+sluzby:
+  znacka: What we do
+  nadpis: From board decisions to everyday behaviour.
+  polozky:
+    - nazov: Regulatory advisory
+      text: Gap analyses and implementation of DORA, NIS2, the Cybersecurity Act, ISO 27001 and CRA. Reports and board materials written for management.
+    - nazov: Nodiem
+      text: A living map of your assets, ICT suppliers and the risks between them. A third-party register ready for supervision – not a spreadsheet that's outdated the day it's saved.
+    - nazov: Training and awareness
+      text: Role-based training for management, procurement, legal, IT and all staff. Short modules and real cases from Slovakia and Czechia.
+    - nazov: Exit and resilience
+      text: Supplier exit strategies, BCM and DR testing in practice. A ready answer to "what if our provider stops tomorrow".
+
+nodiem:
+  znacka: Nodiem · Connected resilience platform
+  nadpis: Your risk is shaped like a network. Nodiem finally shows it.
+  text: Every asset, supplier and sub-supplier is a node. The links between them – dependency, criticality, data flow – show where the chain breaks.
+  body:
+    - nazov: Dependency map
+      text: See not just who you use, but who depends on whom.
+    - nazov: Verify once, reuse everywhere
+      text: Fill in a supplier profile once and it flows into your DORA register, NIS2 register and ISO 27001 evidence.
+    - nazov: Risk concentration
+      text: Reveals when several critical services quietly rely on the same sub-supplier.
+    - nazov: Up-to-date data
+      text: A new certificate, an incident or a change of ownership shows up right away, not at the next annual review.
+  stav: Nodiem is in development. We are looking for the first companies to pilot it.
+  graf_firma: Your company
+  graf_spolocny_1: Shared
+  graf_spolocny_2: sub-supplier
+
+o_nas:
+  znacka: Why Verifidia
+  nadpis: Verify + fides. Verification and trust.
+  text: The name says what we do. We verify that your decisions on regulation, cybersecurity and risk management are sound, defensible and ready for supervision. We combine expert advisory with our own software, so recommendations don't end up as a one-off report.
+  ludia_nadpis: Who is behind Verifidia
+  linkedin: LinkedIn profile
+
+kontakt:
+  znacka: Contact
+  nadpis: Let's start with a conversation.
+  text: In a free intro consultation we'll go through what actually applies to you and where it makes sense to start.
+
+paticka:
+  prava: All rights reserved.

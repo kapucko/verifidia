@@ -1,0 +1,15 @@
+{%- assign t = site.data[page.lang] -%}
+{%- assign k = site.data.kontakt -%}
+<footer class="paticka">
+  <div class="wrap paticka__in">
+    <div class="paticka__znacka">
+      <span class="znacka__slovo">Verifidia</span>
+      <span class="paticka__claim">{{ t.claim }}</span>
+    </div>
+    <div class="paticka__info">
+      {%- if k.email != "" %}<a href="mailto:{{ k.email }}">{{ k.email }}</a>{% endif %}
+      {%- if k.linkedin != "" %}<a href="{{ k.linkedin }}" rel="noopener">LinkedIn</a>{% endif %}
+      <span>© {{ site.time | date: '%Y' }} Verifidia{% if k.firma != "" %} · {{ k.firma }}{% endif %}. {{ t.paticka.prava }}</span>
+    </div>
+  </div>
+</footer>

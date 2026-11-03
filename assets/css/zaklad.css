@@ -1,0 +1,173 @@
+/* =========================================================
+   Kostra webu (rozloženie, medzery).
+   Farby a písma nastavuje dizajn.css v bloku :root.
+   ========================================================= */
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--pozadie);
+  color: var(--text);
+  font-family: var(--font-text);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+img, svg { display: block; max-width: 100%; }
+h1, h2, h3 { margin: 0; font-family: var(--font-nadpis); font-weight: var(--vaha-nadpis, 500); line-height: 1.12; text-wrap: balance; }
+p { margin: 0; text-wrap: pretty; }
+a { color: inherit; }
+ul, ol { margin: 0; padding: 0; list-style: none; }
+
+.wrap { width: 100%; max-width: 1160px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 40px); }
+
+.skip { position: absolute; left: -9999px; top: 0; padding: .6rem 1rem; background: var(--akcent); color: var(--na-akcente); z-index: 100; }
+.skip:focus { left: 1rem; top: 1rem; }
+:focus-visible { outline: 2px solid var(--akcent); outline-offset: 3px; }
+
+/* ---------- Gradient loga (farby z dizajnu) ---------- */
+.zlato-1 { stop-color: var(--zlato-1); }
+.zlato-2 { stop-color: var(--zlato-2); }
+.zlato-3 { stop-color: var(--zlato-3); }
+
+/* ---------- Hlavička ---------- */
+.hlavicka {
+  position: sticky; top: 0; z-index: 50;
+  background: var(--hlavicka-pozadie);
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--linka);
+}
+.hlavicka__in { display: flex; align-items: center; gap: 2rem; min-height: 72px; }
+.znacka { display: flex; align-items: center; gap: .7rem; text-decoration: none; margin-right: auto; }
+.znacka__v { width: 34px; height: 34px; }
+.znacka__slovo {
+  font-family: var(--font-znacka); font-weight: 500; text-transform: uppercase;
+  letter-spacing: .3em; font-size: 1.05rem; color: var(--znacka-farba, var(--akcent));
+}
+.menu { display: flex; gap: 1.8rem; }
+.menu a { text-decoration: none; font-size: .92rem; color: var(--text-tlmeny); transition: color .2s; }
+.menu a:hover { color: var(--text); }
+.hlavicka__akcie { display: flex; align-items: center; gap: 1rem; }
+.jazyk {
+  font-size: .8rem; letter-spacing: .12em; text-decoration: none; color: var(--text-tlmeny);
+  padding: .35rem .55rem; border: 1px solid var(--linka); border-radius: var(--r-male, 4px);
+}
+.jazyk:hover { color: var(--text); border-color: var(--akcent); }
+
+/* ---------- Tlačidlá ---------- */
+.tlacidlo {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 48px; padding: .8rem 1.5rem;
+  font-family: var(--font-text); font-size: .95rem; font-weight: 500; letter-spacing: var(--tlacidlo-rozostup, .02em);
+  text-decoration: none; text-align: center;
+  background: var(--tlacidlo-pozadie, var(--akcent)); color: var(--na-akcente);
+  border: 1px solid transparent; border-radius: var(--r-tlacidlo, 2px);
+  transition: transform .2s, box-shadow .2s, background .2s, color .2s;
+}
+.tlacidlo:hover { transform: translateY(-1px); box-shadow: var(--tlacidlo-tien, 0 8px 24px rgba(0,0,0,.2)); }
+.tlacidlo--obrys { background: transparent; color: var(--akcent); border-color: var(--akcent); }
+.tlacidlo--obrys:hover { background: var(--akcent-jemny); box-shadow: none; }
+.tlacidlo--male { min-height: 40px; padding: .5rem 1.1rem; font-size: .88rem; }
+.akcie { display: flex; flex-wrap: wrap; gap: .9rem; }
+
+/* ---------- Úvod ---------- */
+.hero { padding: clamp(4rem, 10vw, 8rem) 0 clamp(3.5rem, 8vw, 6rem); }
+.hero__in { display: grid; gap: 3rem; align-items: center; }
+.hero__claim { font-size: .8rem; letter-spacing: .32em; text-transform: uppercase; color: var(--akcent); margin-bottom: 1.4rem; }
+.hero__nadpis { font-size: clamp(2.3rem, 5.4vw, 4.3rem); }
+.hero__popis { margin-top: 1.5rem; font-size: 1.15rem; color: var(--text-tlmeny); max-width: 38rem; }
+.hero .akcie { margin-top: 2.2rem; }
+.regulacie { display: flex; flex-wrap: wrap; gap: .5rem .6rem; margin-top: 2.6rem; }
+.regulacie li {
+  font-size: .78rem; letter-spacing: .1em; text-transform: uppercase;
+  padding: .32rem .7rem; border: 1px solid var(--linka); border-radius: var(--r-stitok, 2px); color: var(--text-tlmeny);
+}
+
+/* ---------- Sekcie ---------- */
+.sekcia { padding: clamp(4rem, 9vw, 7rem) 0; }
+.sekcia__hlava { max-width: 44rem; margin-bottom: clamp(2.5rem, 5vw, 3.5rem); }
+.sekcia__znacka { font-size: .78rem; letter-spacing: .24em; text-transform: uppercase; color: var(--akcent); margin-bottom: 1rem; }
+.sekcia h2 { font-size: clamp(1.9rem, 3.8vw, 3rem); }
+.sekcia__uvod { margin-top: 1.2rem; font-size: 1.1rem; color: var(--text-tlmeny); }
+.sekcia h3 { font-size: 1.35rem; margin-bottom: .6rem; }
+.sekcia li p { color: var(--text-tlmeny); }
+
+.stlpce { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--stlpce-medzera, 2rem); }
+.stlpec__cislo { display: block; margin-bottom: 1rem; color: var(--akcent); }
+
+.sluzby__zoznam { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--sluzby-medzera, 1.5rem); }
+.sluzba { padding: 2rem; }
+.sluzba__cislo { display: block; font-size: .85rem; letter-spacing: .15em; color: var(--akcent); margin-bottom: 1.2rem; }
+
+.nodiem__in { display: grid; grid-template-columns: 1.05fr 1fr; gap: clamp(2.5rem, 6vw, 5rem); align-items: center; }
+.nodiem__znacka { display: flex; align-items: center; gap: .7rem; }
+.nodiem__ikona { width: 28px; height: 28px; flex: none; }
+.nodiem__body { display: grid; grid-template-columns: 1fr 1fr; gap: 1.6rem 2rem; margin: 2.4rem 0; }
+.nodiem__body h3 { font-size: 1.1rem; margin-bottom: .35rem; }
+.nodiem__body p { font-size: .96rem; }
+.nodiem__stav { font-size: .92rem; color: var(--text-tlmeny); margin-bottom: 1.4rem; padding-left: 1rem; border-left: 2px solid var(--akcent); }
+
+.o-nas__in { display: grid; grid-template-columns: 1.1fr .9fr; gap: clamp(2.5rem, 6vw, 5rem); align-items: start; }
+.o-nas__uvod, .ludia { min-width: 0; }
+.o-nas__text { margin-top: 1.4rem; font-size: 1.2rem; color: var(--text-tlmeny); }
+.ludia { display: grid; gap: 1.2rem; }
+.ludia .sekcia__znacka { margin-bottom: 0; }
+.clovek { display: grid; gap: 1.2rem; padding: clamp(1.6rem, 3vw, 2.2rem); background: var(--karta, transparent); border: 1px solid var(--linka); border-radius: 24px; }
+.clovek__hlava { display: flex; align-items: center; gap: 1.2rem; }
+.clovek__foto { flex: none; width: 76px; height: 76px; border-radius: 50%; overflow: hidden; display: grid; place-items: center; border: 1px solid var(--akcent); background: var(--akcent-jemny); }
+.clovek__foto img { width: 100%; height: 100%; object-fit: cover; }
+.clovek__foto span { font-family: var(--font-znacka); font-size: 1.6rem; font-weight: 600; letter-spacing: .08em; color: var(--akcent); }
+.clovek__meno { font-size: 1.55rem; margin: 0; }
+.clovek__rola { margin-top: .25rem; font-size: .8rem; letter-spacing: .2em; text-transform: uppercase; color: var(--akcent); }
+.clovek__text { color: var(--text-tlmeny); }
+.clovek__odkaz { justify-self: start; font-size: .92rem; color: var(--akcent); text-decoration: none; border-bottom: 1px solid var(--linka); padding-bottom: 2px; }
+.clovek__odkaz:hover { border-color: var(--akcent); }
+
+.kontakt__in { max-width: 46rem; }
+.kontakt__email { display: inline-block; margin: 2rem 0 2rem; font-family: var(--font-nadpis); font-size: clamp(1.6rem, 4vw, 2.6rem); color: var(--akcent); text-decoration: none; border-bottom: 1px solid var(--linka); word-break: break-word; }
+.kontakt__email:hover { border-color: var(--akcent); }
+
+/* ---------- Graf závislostí ---------- */
+.graf { width: 100%; height: auto; overflow: visible; }
+.graf__hrany line { stroke: var(--graf-hrana); stroke-width: 1.2; }
+.graf__riziko line { stroke: var(--graf-riziko); stroke-width: 1.6; stroke-dasharray: 5 6; }
+.graf__uzly circle { fill: var(--graf-uzol); stroke: var(--graf-obrys, none); stroke-width: 1.5; }
+.graf__sub circle { fill: var(--graf-sub); }
+.graf__firma { fill: url(#v-zlato); }
+.graf__spolocny { fill: var(--graf-riziko); }
+.graf__pulz { fill: none; stroke: var(--graf-riziko); stroke-width: 1.5; transform-origin: 430px 200px; animation: pulz 2.6s ease-out infinite; }
+.graf__popis { font-family: var(--font-text); font-size: 14px; fill: var(--text-tlmeny); letter-spacing: .04em; paint-order: stroke; stroke: var(--graf-uzol); stroke-width: 5px; stroke-linejoin: round; }
+.graf__popis--riziko { fill: var(--graf-riziko); }
+@keyframes pulz { from { transform: scale(1); opacity: .9; } to { transform: scale(2.6); opacity: 0; } }
+@keyframes tok { to { stroke-dashoffset: -22; } }
+.graf__riziko line { animation: tok 1.6s linear infinite; }
+
+/* ---------- Pätička ---------- */
+.paticka { padding: 2.5rem 0; border-top: 1px solid var(--linka); font-size: .88rem; color: var(--text-tlmeny); }
+.paticka__in { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1.2rem 2rem; }
+.paticka__znacka { display: flex; align-items: baseline; gap: 1rem; flex-wrap: wrap; }
+.paticka__claim { font-size: .75rem; letter-spacing: .28em; text-transform: uppercase; }
+.paticka__info { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; }
+.paticka__info a { text-decoration: none; }
+.paticka__info a:hover { color: var(--akcent); }
+
+/* ---------- Mobil ---------- */
+@media (max-width: 900px) {
+  .menu { display: none; }
+  .stlpce, .sluzby__zoznam, .nodiem__in, .o-nas__in { grid-template-columns: 1fr; }
+}
+@media (max-width: 560px) {
+  body { font-size: 1rem; }
+  .hlavicka__in { gap: 1rem; min-height: 64px; }
+  .znacka__slovo { letter-spacing: .22em; font-size: .95rem; }
+  .znacka__v { width: 28px; height: 28px; }
+  .tlacidlo--male { display: none; }
+  .nodiem__body { grid-template-columns: 1fr; }
+  .sluzba { padding: 1.6rem 1.3rem; }
+  .akcie .tlacidlo { width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

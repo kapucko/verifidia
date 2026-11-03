@@ -1,0 +1,13 @@
+# Ľudia za Verifidiou (sekcia „Kto stojí za Verifidiou“).
+# - foto: cesta k fotke, napr. /assets/img/lydia.jpg (štvorcová, aspoň 400×400 px).
+#   Kým je prázdna, zobrazia sa iniciály.
+# - Ďalšieho človeka pridáte skopírovaním celého bloku od „- meno:“.
+
+- meno: Lýdia Kapišinská
+  rola: Founder & CEO
+  inicialy: LK
+  linkedin: https://www.linkedin.com/in/lydia-kapisinska/
+  foto: ""
+  text:
+    sk: Lýdia pomáha vedeniu firiem porozumieť DORA, NIS2, zákonu o kybernetickej bezpečnosti a ISO 27001 a premeniť ich na rozhodnutia, ktoré sú praktické a obhájiteľné pred dohľadom. Venuje sa kybernetickej bezpečnosti, riadeniu rizík a tretích strán a regulačný jazyk prekladá do reči, ktorej rozumie board. O regulácii a digitálnej odolnosti pravidelne píše na LinkedIne.
+    en: Lýdia helps management understand DORA, NIS2, the Slovak Cybersecurity Act and ISO 27001 and turn them into decisions that are practical and defensible before supervisors. She focuses on cybersecurity, risk and third-party management, translating regulatory language into terms a board can act on. She writes regularly about regulation and digital resilience on LinkedIn.

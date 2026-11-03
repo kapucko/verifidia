@@ -1,0 +1,20 @@
+{%- assign t = site.data[page.lang] -%}
+<section class="sekcia nodiem" id="nodiem">
+  <div class="wrap nodiem__in">
+    <div class="nodiem__text">
+      <p class="sekcia__znacka nodiem__znacka">{% include nodiem-ikona.html trieda="nodiem__ikona" %}<span>{{ t.nodiem.znacka }}</span></p>
+      <h2>{{ t.nodiem.nadpis }}</h2>
+      <p class="sekcia__uvod">{{ t.nodiem.text }}</p>
+      <ul class="nodiem__body">
+        {%- for b in t.nodiem.body %}
+        <li><h3>{{ b.nazov }}</h3><p>{{ b.text }}</p></li>
+        {%- endfor %}
+      </ul>
+      <p class="nodiem__stav">{{ t.nodiem.stav }}</p>
+      <a class="tlacidlo tlacidlo--obrys" href="#kontakt">{{ t.tlacidla.nodiem }}</a>
+    </div>
+    <div class="nodiem__vizual">
+      {% include graf.html popisy=true %}
+    </div>
+  </div>
+</section>

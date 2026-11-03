@@ -1,0 +1,8 @@
+_site/
+.jekyll-cache/
+.sass-cache/
+Gemfile.lock
+vendor/
+_nahlad/
+node_modules/
+.DS_Store

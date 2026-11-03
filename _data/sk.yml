@@ -1,0 +1,108 @@
+# Slovenské texty webu. Anglická verzia je v en.yml (rovnaká štruktúra).
+#
+# Ako upravovať:
+# - Meňte len text za dvojbodkou, nie názvy pred ňou (nadpis:, text: ...).
+# - Ak text obsahuje dvojbodku, dajte ho celý do úvodzoviek "...".
+# - **slovo** = tučné písmo.
+
+meta:
+  titulok: Verifidia – digital compliance s istotou
+  popis: Pomáhame manažmentu rozhodovať sa s istotou v regulovanom prostredí – DORA, NIS2, zákon o kybernetickej bezpečnosti, ISO 27001. Poradenstvo, softvér Nodiem a vzdelávanie.
+  locale: sk_SK
+  preskocit: Preskočiť na obsah
+  menu: Hlavná navigácia
+
+# Prepínač jazyka v hlavičke
+jazyk:
+  iny_text: EN
+  iny_nazov: English
+  iny_odkaz: /en/
+
+navigacia:
+  - text: Náš prístup
+    odkaz: "#pristup"
+  - text: Služby
+    odkaz: "#sluzby"
+  - text: Nodiem
+    odkaz: "#nodiem"
+  - text: Kontakt
+    odkaz: "#kontakt"
+
+tlacidla:
+  hlavne: Dohodnúť úvodnú konzultáciu
+  hlavicka: Konzultácia
+  sekundarne: Čo robíme
+  nodiem: Mám záujem o pilot
+  napisat: Napísať e-mail
+
+claim: Think resilient.
+
+hero:
+  nadpis: Rozhodujte sa v regulácii s istotou.
+  text: Pomáhame manažmentu porozumieť regulácii, riadiť riziká a rozhodovať sa o tretích stranách tak, aby rozhodnutia boli obhájiteľné, praktické a pripravené na dohľad.
+
+# Regulácie, ktoré sa zobrazia ako štítky v úvode
+regulacie:
+  - DORA
+  - NIS2 (cez Zákon o KB)
+  - ISO 27001
+  - CRA
+
+pristup:
+  znacka: Náš prístup
+  nadpis: Regulácia preložená do rozhodnutí.
+  text: DORA, CRA, NIS2 aj ISO 27001 sa dajú zvládnuť s prehľadom. Namiesto auditného jazyka dostanete jasné odporúčania, ktorým rozumie vedenie aj tím.
+  stlpce:
+    - nazov: Čo musíte
+      text: Povinnosti, ktoré sa vás reálne týkajú – podľa sektora, veľkosti, kritickosti služieb a dodávateľov.
+    - nazov: Čo má zmysel
+      text: Opatrenia s najväčším prínosom pre odolnosť firmy, zoradené podľa priority.
+    - nazov: Čo je zbytočné
+      text: Formálne cvičenia a papier do šuplíka, na ktoré nemusíte míňať čas ani rozpočet.
+
+sluzby:
+  znacka: Čo robíme
+  nadpis: Od rozhodnutia vedenia po správanie ľudí.
+  polozky:
+    - nazov: Regulačné poradenstvo
+      text: Gap analýzy a implementácia DORA, NIS2, zákona o KB, ISO 27001 a CRA. Manažérsky zrozumiteľné reporty a podklady pre board.
+    - nazov: Nodiem
+      text: Živá mapa aktív, ICT dodávateľov a rizík medzi nimi. Register tretích strán pripravený na dohľad – nie excel, ktorý je zastaraný v deň uloženia.
+    - nazov: Vzdelávanie a povedomie
+      text: Tréningy podľa rolí pre vedenie, nákup, právnikov, IT aj bežných zamestnancov. Krátke moduly a reálne prípady zo Slovenska a Česka.
+    - nazov: Exit a odolnosť
+      text: Exit stratégie dodávateľov, BCM a DR testy v praxi. Pripravená odpoveď na otázku „čo ak nám zajtra skončí provider“.
+
+nodiem:
+  znacka: Nodiem · Connected resilience platform
+  nadpis: Vaše riziko má tvar siete. Nodiem vám ju konečne ukáže.
+  text: Každé aktívum, dodávateľ a sub-dodávateľ je uzol. Väzby medzi nimi – závislosť, kritickosť, dátový tok – ukážu, kde sa reťazec láme.
+  body:
+    - nazov: Mapa závislostí
+      text: Vidíte nielen koho používate, ale aj kto je na kom závislý.
+    - nazov: Jedno overenie, viac registrov
+      text: Profil dodávateľa vyplníte raz a premietne sa do registra pre DORA, NIS2 aj do dôkazov pre ISO 27001.
+    - nazov: Koncentrácia rizika
+      text: Odhalí, keď viaceré kritické služby nepriamo stoja na jednom sub-dodávateľovi.
+    - nazov: Aktuálne údaje
+      text: Nový certifikát, incident či zmena vlastníka sa prejaví hneď, nie až pri ročnom prehodnotení.
+  stav: Nodiem je vo vývoji. Hľadáme prvé firmy na pilotné nasadenie.
+  # Popisy v grafe
+  graf_firma: Vaša firma
+  graf_spolocny_1: Spoločný
+  graf_spolocny_2: sub-dodávateľ
+
+o_nas:
+  znacka: Prečo Verifidia
+  nadpis: Verify + fides. Overenie a dôvera.
+  text: Názov nesie to, čo robíme. Overujeme, že vaše rozhodnutia v regulácii, kybernetickej bezpečnosti a riadení rizík sú správne, obhájiteľné a pripravené na dohľad. Odborné poradenstvo spájame s vlastným softvérom, aby odporúčania nezostali len jednorazovým reportom.
+  ludia_nadpis: Kto stojí za Verifidiou
+  linkedin: Profil na LinkedIne
+
+kontakt:
+  znacka: Kontakt
+  nadpis: Začnime rozhovorom.
+  text: Na úvodnej bezplatnej konzultácii spolu prejdeme, čo sa vás reálne týka a kde má zmysel začať.
+
+paticka:
+  prava: Všetky práva vyhradené.
