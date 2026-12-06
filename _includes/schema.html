@@ -1,0 +1,115 @@
+{%- assign t = site.data[page.lang] -%}
+{%- assign k = site.data.kontakt -%}
+{%- assign root_url = '/' | absolute_url -%}
+{%- assign canonical_url = page.url | replace: 'index.html', '' | absolute_url -%}
+{%- assign page_title = page.title | default: t.meta.titulok -%}
+{%- assign page_desc = page.description | default: t.meta.popis -%}
+{%- if page.og_image -%}
+  {%- assign og_image_url = page.og_image | absolute_url -%}
+{%- elsif page.lang == 'en' -%}
+  {%- assign og_image_url = '/assets/img/og-verifidia-en.png' | absolute_url -%}
+{%- else -%}
+  {%- assign og_image_url = '/assets/img/og-verifidia-sk.png' | absolute_url -%}
+{%- endif -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "{{ root_url }}#website",
+      "url": "{{ root_url }}",
+      "name": {{ site.title | jsonify }},
+      "inLanguage": ["sk", "en"]
+    },
+    {
+      "@type": ["Organization", "ProfessionalService"],
+      "@id": "{{ root_url }}#organization",
+      "name": {{ site.title | jsonify }},
+      "url": "{{ root_url }}",
+      "logo": "{{ '/assets/img/apple-touch-icon.png' | absolute_url }}",
+      "image": "{{ og_image_url }}",
+      "description": {{ t.meta.popis | jsonify }},
+      {%- if k.email != "" %}
+      "email": {{ k.email | jsonify }},
+      {%- endif %}
+      {%- if k.telefon != "" %}
+      "telephone": {{ k.telefon | jsonify }},
+      {%- endif %}
+      {%- if k.linkedin != "" %}
+      "sameAs": [{{ k.linkedin | jsonify }}],
+      {%- endif %}
+      {%- if site.data.ludia and site.data.ludia.size > 0 %}
+      "founder": {
+        "@id": "{{ root_url }}#founder"
+      },
+      {%- endif %}
+      "knowsAbout": [
+        "DORA",
+        "NIS2",
+        "Cyber Resilience Act",
+        "Digital Operational Resilience Act",
+        "Third-Party Risk Management",
+        "Cybersecurity"
+      ],
+      "areaServed": ["SK", "CZ", "EU"]
+    },
+    {%- for c in site.data.ludia %}
+    {
+      "@type": "Person",
+      "@id": "{{ root_url }}#{% if forloop.first %}founder{% else %}person-{{ forloop.index }}{% endif %}",
+      "name": {{ c.meno | jsonify }},
+      "jobTitle": {{ c.rola | jsonify }},
+      "description": {{ c.text[page.lang] | jsonify }},
+      {%- if c.foto != "" %}
+      "image": "{{ c.foto | absolute_url }}",
+      {%- endif %}
+      {%- if c.linkedin != "" %}
+      "sameAs": [{{ c.linkedin | jsonify }}],
+      {%- endif %}
+      {%- if c.certifikaty and c.certifikaty.size > 0 %}
+      "hasCredential": [
+        {%- for cert in c.certifikaty %}
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": {{ cert.nazov | jsonify }},
+          "alternateName": {{ cert.skratka | jsonify }}{% if cert.odkaz != "" %},
+          "url": {{ cert.odkaz | jsonify }}{% endif %}
+        }{% unless forloop.last %},{% endunless %}
+        {%- endfor %}
+      ],
+      {%- endif %}
+      "worksFor": {
+        "@id": "{{ root_url }}#organization"
+      }
+    },
+    {%- endfor %}
+    {
+      "@type": "SoftwareApplication",
+      "@id": "{{ root_url }}#nodiem",
+      "name": "Nodiem",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "description": {{ t.nodiem.text | jsonify }},
+      "url": "{{ canonical_url }}#nodiem",
+      "creator": {
+        "@id": "{{ root_url }}#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "{{ canonical_url }}#webpage",
+      "url": "{{ canonical_url }}",
+      "name": {{ page_title | jsonify }},
+      "description": {{ page_desc | jsonify }},
+      "inLanguage": {{ page.lang | jsonify }},
+      "isPartOf": {
+        "@id": "{{ root_url }}#website"
+      },
+      "about": {
+        "@id": "{{ root_url }}#organization"
+      }
+    }
+  ]
+}
+</script>

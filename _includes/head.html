@@ -1,17 +1,50 @@
 {%- assign t = site.data[page.lang] -%}
+{%- assign canonical_url = page.url | replace: 'index.html', '' | absolute_url -%}
+{%- assign page_title = page.title | default: t.meta.titulok -%}
+{%- assign page_desc = page.description | default: t.meta.popis -%}
+{%- if page.og_image -%}
+  {%- assign og_image_url = page.og_image | absolute_url -%}
+{%- elsif page.lang == 'en' -%}
+  {%- assign og_image_url = '/assets/img/og-verifidia-en.png' | absolute_url -%}
+{%- else -%}
+  {%- assign og_image_url = '/assets/img/og-verifidia-sk.png' | absolute_url -%}
+{%- endif -%}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ t.meta.titulok }}</title>
-<meta name="description" content="{{ t.meta.popis }}">
+<meta name="theme-color" content="#26090f">
+<title>{{ page_title }}</title>
+{%- if page.noindex %}
+<meta name="robots" content="noindex, follow">
+{%- else %}
+<meta name="description" content="{{ page_desc }}">
+<link rel="canonical" href="{{ canonical_url }}">
 <meta property="og:type" content="website">
-<meta property="og:title" content="{{ t.meta.titulok }}">
-<meta property="og:description" content="{{ t.meta.popis }}">
+<meta property="og:site_name" content="{{ site.title }}">
+<meta property="og:url" content="{{ canonical_url }}">
+<meta property="og:title" content="{{ page_title }}">
+<meta property="og:description" content="{{ page_desc }}">
 <meta property="og:locale" content="{{ t.meta.locale }}">
+<meta property="og:locale:alternate" content="{% if page.lang == 'sk' %}en_GB{% else %}sk_SK{% endif %}">
+<meta property="og:image" content="{{ og_image_url }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{ page_title }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ page_title }}">
+<meta name="twitter:description" content="{{ page_desc }}">
+<meta name="twitter:image" content="{{ og_image_url }}">
 <link rel="alternate" hreflang="sk" href="{{ '/' | absolute_url }}">
 <link rel="alternate" hreflang="en" href="{{ '/en/' | absolute_url }}">
+<link rel="alternate" hreflang="x-default" href="{{ '/' | absolute_url }}">
+{%- endif %}
 <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+<link rel="icon" href="{{ '/assets/img/favicon-96.png' | relative_url }}" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="{{ '/assets/img/apple-touch-icon.png' | relative_url }}" sizes="180x180">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Figtree:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="{{ '/assets/css/zaklad.css' | relative_url }}">
 <link rel="stylesheet" href="{{ '/assets/css/dizajn.css' | relative_url }}">
+{%- unless page.noindex %}
+{% include schema.html %}
+{%- endunless %}
